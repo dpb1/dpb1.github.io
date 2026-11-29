@@ -3,6 +3,7 @@ layout: post
 title: "Hiking Red Mountain Trail in Manitou Springs"
 date: 2026-11-28 15:43:00 -0700
 categories: hiking colorado-springs
+image: /images/red-mountain-overlook.jpg
 ---
 
 After turning 50, I decided to take at least 50 hikes on trails I have never
