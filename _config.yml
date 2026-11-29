@@ -25,9 +25,9 @@ permalink: /:year/:month/:day/:title:output_ext
 
 defaults:
   - scope:
-      patch: ""
-  values:
-    images: /images/red-mountain-summit-pikes-peak.jpg
+      path: ""
+    values:
+      image: /images/red-mountain-summit-pikes-peak.jpg
 
 # Build settings
 markdown: kramdown
