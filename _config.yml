@@ -19,7 +19,7 @@ baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://dpb1.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: davidpbritton
 github_username:  dpb1
-bluesky_username: @dpb.bsky.social
+bluesky_username: dpb.bsky.social
 permalink: /:year/:month/:day/:title:output_ext
 
 
