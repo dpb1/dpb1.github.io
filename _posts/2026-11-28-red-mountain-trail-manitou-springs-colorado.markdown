@@ -16,8 +16,8 @@ in Manitou Springs turned out to be the perfect spot. Conditions were fantastic
 from start to finish, clear skies, and just a few fellow hikers I passed along
 the way.
 
-[/images/red-mountain-overlook.jpg]
-[/images/red-mountain-trail.png]
+[{{ "/images/red-mountain-overlook.jpg" | absolute_url }}]
+[{{ "/images/red-mountain-trail.png" | absolute_url }}]
 
 The trail is at the top of Pawnee Ave, through a Manitou neighborhood, and
 there is no parking at the trailhead, or in the neighborhoods unless you are a
@@ -27,9 +27,9 @@ walk from the parking lot up. Look for the Intermann trail sign on the right
 side of the road, which you will be on for a short bit before Red Mountain
 Trail. The Alltrails app had good directions.
 
-[/images/red-mountain-pawnee.jpg]
-[/images/red-mountain-intermann.jpg]
-[/images/red-mountain-trail-forks.jpg]
+[{{ "/images/red-mountain-pawnee.jpg" | absolute_url }}]
+[{{ "/images/red-mountain-intermann.jpg" | absolute_url }}]
+[{{ "/images/red-mountain-trail-forks.jpg" | absolute_url }}]
 
 The hike itself is mostly moderate and shaded through a ponderosa pine forest,
 with a steady climb and just enough variety to keep things interesting. It has
@@ -39,9 +39,9 @@ trip). The path is also mostly easy to follow and well-marked. The larger
 Intermann trail does have multiple turn-offs for other trails, so check your
 maps to stay on route.
 
-[/images/red-mountain-sign.jpg]
-[/images/red-mountain-steps.jpg]
-[/images/red-mountain-summit-from-below.jpg]
+[{{ "/images/red-mountain-sign.jpg" | absolute_url }}]
+[{{ "/images/red-mountain-steps.jpg" | absolute_url }}]
+[{{ "/images/red-mountain-summit-from-below.jpg" | absolute_url }}]
 
 The payoff at the top is well worth the effort. From the summit, you get a
 framed view of Pikes Peak rising behind Mount Manitou (where the incline
@@ -49,16 +49,16 @@ ascends) and Cameron Cone, amoung others.  You also get a sweeping view of town
 below, and whole networks of other trails winding through the surrounding
 hills.
 
-[/images/red-mountain-summit-manitou.jpg]
+[{{ "/images/red-mountain-summit-manitou.jpg" | absolute_url }}]
 
-[/images/red-mountain-summit-pikes-peak.jpg]
+[{{ "/images/red-mountain-summit-pikes-peak.jpg" | absolute_url }}]
 
 From the other side of the summit, you get a wonderful look at Garden of the
 Gods to the northeast, and downtown Colorado Springs to the east.
 
-[/images/red-mountain-summit-garden-of-the-gods.jpg]
+[{{ "/images/red-mountain-summit-garden-of-the-gods.jpg" | absolute_url }}]
 
-[/images/red-mountain-summit-downtown.jpg]
+[{{ "/images/red-mountain-summit-downtown.jpg" | absolute_url }}]
 
 While on the Summit, don't forget to observe the foundation that remains from
 the old Summit house from the Red Mountain Incline (you will be literally
@@ -74,6 +74,6 @@ area](https://manitouspringsheritagecenter.org/who-was-emma-crawford/), and is
 now memorialized by the annual [Emma Crawford Coffin
 Races](https://manitousprings.org/emma-crawford-coffin-races/).
 
-[/images/red-mountain-summit-foundation.jpg]
+[{{ "/images/red-mountain-summit-foundation.jpg" | absolute_url }}]
 
 Get out there.
