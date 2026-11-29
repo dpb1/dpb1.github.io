@@ -49,16 +49,15 @@ ascends) and Cameron Cone, amoung others.  You also get a sweeping view of town
 below, and whole networks of other trails winding through the surrounding
 hills.
 
-![]({{ "/images/red-mountain-summit-manitou.jpg" | absolute_url }})
+![]({{ "/images/red-mountain-manitou-springs.jpg" | absolute_url }})
 
-![]({{ "/images/red-mountain-summit-pikes-peak.jpg" | absolute_url }})
+![]({{ "/images/red-mountain-pikes-peak.jpg" | absolute_url }})
 
 From the other side of the summit, you get a wonderful look at Garden of the
 Gods to the northeast, and downtown Colorado Springs to the east.
 
-![]({{ "/images/red-mountain-summit-garden-of-the-gods.jpg" | absolute_url }})
-
-![]({{ "/images/red-mountain-summit-downtown.jpg" | absolute_url }})
+![]({{ "/images/red-mountain-garden-of-the-gods.jpg" | absolute_url }})
+![]({{ "/images/red-mountain-downtown.jpg" | absolute_url }})
 
 While on the Summit, don't forget to observe the foundation that remains from
 the old Summit house from the Red Mountain Incline (you will be literally
