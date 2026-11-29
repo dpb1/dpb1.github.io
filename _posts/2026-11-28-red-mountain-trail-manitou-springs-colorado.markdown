@@ -5,10 +5,10 @@ date: 2026-11-28 15:43:00 -0700
 categories: hiking colorado-springs
 ---
 
-After turning 50 this year, I decided to take at least 50 hikes this year on
-trails I have never done before. My goal is to not let the weather stop me and
-enjoy the conditions given. With so many options around Denver and Colorado
-Springs, it should be a fun goal to help stay active.
+After turning 50, I decided to take at least 50 hikes on trails I have never
+done before. My goal is to not let the weather stop me and enjoy the conditions
+given. With so many options around Denver and Colorado Springs, it should be a
+fun goal to help stay active.
 
 With Thanksgiving behind me, I decided to enjoy the sunny Saturday morning in
 late November. [Red Mountain Trail](https://maps.app.goo.gl/cjXKebH1pzYzMDJy5)
