@@ -107,10 +107,6 @@ The fog gave me the opportunity to pay more attention to the beautiful conifer f
     <figcaption hidden>Douglas-fir beside a foggy rock outcrop</figcaption>
   </figure>
   <figure>
-    <img src="/images/muscoco/tall-conifer-fog-rocky-slope.jpg" alt="One of the taller Ponderosa pines I saw" loading="lazy">
-    <figcaption hidden>One of the taller Ponderosa pines I saw</figcaption>
-  </figure>
-  <figure>
     <img src="/images/muscoco/young-pine-needle-slope-foggy-trees.jpg" alt="Young Douglas-fir in a small clearing on the hike up" loading="lazy">
     <figcaption hidden>Young Douglas-fir in a small clearing on the hike up</figcaption>
   </figure>
