@@ -4,7 +4,7 @@ title: "Paint Mines Interpretive Park Hike"
 date: 2026-12-26 08:00:00 -0700
 categories: [hiking, paint-mines, 50-at-50]
 description: "Winter hike through the hoodoos, caprock formations, and canyon corridors at Paint Mines Interpretive Park."
-image: /images/paint-mines/paint-mines-sun-flare-prairie-trail.jpg
+image: /images/paint-mines/paint-mines-caprock-hoodoos-trail.jpg
 ---
 
 <!-- Featured inline hero image -->
